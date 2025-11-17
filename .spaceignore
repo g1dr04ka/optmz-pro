@@ -1,0 +1,43 @@
+# Файлы, которые не нужно загружать на Space Web
+
+# Переменные окружения (используйте переменные в панели Space Web)
+.env
+.env.local
+
+# Данные бота (создадутся автоматически)
+bot_data.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+*.log
+
+# Временные файлы
+*.tmp
+*.bak
+
+# Документация (опционально)
+*.md
+README.md
+ADMIN_GUIDE.md
+SETUP.txt
+INSTALL.txt
+setup_env.py
+
